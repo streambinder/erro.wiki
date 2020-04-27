@@ -5,7 +5,7 @@ To download latest version, please, reach latest [GitHub repository](https://git
 ```bash
 lang="en"
 variant="europass"
-release="https://github.com/streambinder/curriculum-vitae/releases/latest"
+release="https://github.com/streambinder/resume/releases/latest"
 origin="$(curl -Ls -o /dev/null -w %{url_effective} "${release}")"
-wget "${origin/tag/download}/${variant}_${lang}.pdf"
+curl "${origin/tag/download}/${variant}_${lang}.pdf" -o resume.pdf
 ```
