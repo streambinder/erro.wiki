@@ -12,7 +12,7 @@ After a first round in which I did implement all the features on my own (look at
 
 Different formats, or templates, are to be made and accessing same data based on a sort of identifiers. Despite how simple this issue could look, it's definitely not, at least if you want to keep something to be somehow proud.
 
-Looking for a nice way to replace my old and misfiring templating engine, I discovered [jinja](https://jinja.palletsprojects.com/). This library allowes you to define `block_start_string` , `variable_start_string` and many other nice things to make it able to detect where exactly in your template you want placeholders and identifiers to be replaced with actual content.
+Looking for a nice way to replace my old and misfiring templating engine, I discovered [jinja](https://jinja.palletsprojects.com/). This library allowes you to define `block_start_string`, `variable_start_string` and many other nice things to make it able to detect where exactly in your template you want placeholders and identifiers to be replaced with actual content.
 
 This scales really good for LaTeX documents, actually:
 
@@ -31,7 +31,7 @@ latex.get_template('template.tex')
     .dump('resume.tex')
 ```
 
-- LaTeX template `template.tex` :
+- LaTeX template `template.tex`:
 
 ```latex
 \begin{document}
@@ -47,7 +47,7 @@ latex.get_template('template.tex')
 \end{document}
 ```
 
-- LaTeX rendered `resume.tex` :
+- LaTeX rendered `resume.tex`:
 
 ```latex
 \begin{document}
@@ -89,13 +89,13 @@ for lang in ['en', 'it']:
             .stream(yaml.safe_load(database_fd))
 ```
 
-- YAML english database `database_en.yaml` :
+- YAML english database `database_en.yaml`:
 
 ```yaml
 author: streambinder in english
 ```
 
-- YAML italian database `database_en.yaml` :
+- YAML italian database `database_it.yaml`:
 
 ```yaml
 author: streambinder in italiano
