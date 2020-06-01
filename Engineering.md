@@ -6,7 +6,7 @@ All of this led me considering templating my documents: many `tex` files as many
 
 On the other hand, I wanted my CV to be internationalized, mantaining a different version of each different format for each language supported.
 
-After a first round in which I did implement all the features on my own (look at [resume@be0c83e](https://github.com/streambinder/resume/tree/be0c83eed88b6fac16a1dced69b913cc2c72ea2a) if interested), I moved to a more solid structure.
+After a first round in which I did implement all the features on my own (look at [erro@be0c83e](https://github.com/streambinder/erro/tree/be0c83eed88b6fac16a1dced69b913cc2c72ea2a) if interested), I moved to a more solid structure.
 
 ## Templating
 
