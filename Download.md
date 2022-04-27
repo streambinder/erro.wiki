@@ -6,6 +6,5 @@ To download latest version, please, reach latest [GitHub repository](https://git
 lang="en"
 variant="europass"
 release="https://github.com/streambinder/erro/releases/latest"
-origin="$(curl -Ls -o /dev/null -w %{url_effective} "${release}")"
-curl "${origin/tag/download}/${variant}_${lang}.pdf" -o resume.pdf
+curl "${release}/download/${variant}_${lang}.pdf" -o resume.pdf
 ```
